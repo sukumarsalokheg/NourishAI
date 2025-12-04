@@ -1,0 +1,5 @@
+{
+  "name": "NourishAI",
+  "description": "A supportive, AI-powered food tracker that uses natural language and image recognition to help you estimate your nutrition without the stress of strict counting.",
+  "requestFramePermissions": []
+}
